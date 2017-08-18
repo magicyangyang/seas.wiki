@@ -1,12 +1,14 @@
 1已发送列表
-礼物直送活动，礼物已发送列表接口
+礼物直送活动，礼物已发送列表接口``
 活动固定红包渠道标识如：
 Aug_18_5k
 Aug_36_10k
 Aug_88_20k
 Aug_10_3k
 Aug_118_25k
-Aug_28_8k
+Aug_28_8k`* 1. > 
+***
+`
  
 路径
 dev: https://api.e.souyidai.com/activity/gift/sentlist
